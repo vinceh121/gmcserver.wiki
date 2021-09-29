@@ -6,3 +6,4 @@
  - Setting up devices
    - [GQ Electronics GMC](Setting-up-GQ-Electronics-GMC)
    - [Cajoe](Setting-up-Cajoe-DIY-kit)
+   - [uRadMonitor](Setting-up-uRadMonitor)
