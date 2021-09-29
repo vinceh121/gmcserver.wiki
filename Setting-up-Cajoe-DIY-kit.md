@@ -1,0 +1,1 @@
+You will need to flash a [custom ESP8266 firmware](https://github.com/vinceh121/gmcserver-cajoe-firmware).
